@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=The Switcher
+Comment=A multi use switcher for cosmic
+Type=Application
+Icon=com.github.matkovich90-1.the-switcher
+Exec=the-switcher %F
+Terminal=false
+StartupNotify=true
+Categories=COSMIC
+Keywords=COSMIC
+MimeType=
